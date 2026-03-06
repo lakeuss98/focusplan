@@ -1,0 +1,11 @@
+{
+  "appTitle": "Planificateur de Projet",
+  "welcomeMessage": "Bienvenue sur FocusPlan",
+  "changeTheme": "Changer le Thème",
+  "noInternet": "Pas de connexion internet",
+  "internetRestored": "Connexion rétablie",
+  "importProject":"Charger les projets",
+  "welcome":"Decomposez vos projets, atteignez vos objectifs.",
+  "noConnection":"Pas de connexion internet",
+  "connectionBack":"Connexion rétablie"
+}

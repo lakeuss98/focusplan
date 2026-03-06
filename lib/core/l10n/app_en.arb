@@ -1,0 +1,12 @@
+{
+  "appTitle": "Project Planner",
+  "welcomeMessage": "Welcome to FocusPlan",
+  "changeTheme": "Change Theme",
+  "noInternet": "No internet connection",
+  "internetRestored": "Connection restored",
+  "importProject":"Import Project",
+  "welcome":"Decomposez our  projects, grap  your objectifs.",
+  "noConnection":"no connection internet",
+  "connectionBack":"Connection restored"
+
+}

@@ -1,0 +1,15 @@
+commandes necessaires
+
+pour génerer les cubits
+
+part of 'name_cubit.dart' dans le  name_state.dart' file
+
+et part 'name_cubit.freezed.dart part 'name_state.dart
+
+
+flutter pub run build_runner build --delete-conflicting-outputs
+
+
+pour generer les fichier de localisation
+flutter gen-l10n
+

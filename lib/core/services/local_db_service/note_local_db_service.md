@@ -1,0 +1,1 @@
+configure sevice to use to communicate from local data base like sql lite for exemple  to store data local disk

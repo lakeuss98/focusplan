@@ -1,0 +1,1 @@
+configure sevice to use to communicate from local storage to store data local disk
